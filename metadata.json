@@ -1,0 +1,6 @@
+{
+  "name": "OROTON",
+  "description": "Real-time communication system with chat, video calls, and presence tracking.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["real-time-chat", "video-conferencing"]
+}
